@@ -34,7 +34,7 @@ Full write-up with commentary: https://betterppt.com/en/ai-powerpoint-redesign-t
 | Text on data slides | Figures kept, enlarged | Figures kept; headlines rewritten, summary lines added | Most figures dropped in default mode | Kept as written |
 | Editing | Editable .pptx for PowerPoint, plus a chat box: type one sentence about any slide and it is redone | Built-in editor | Built-in editor | Built-in editor |
 | Time (Oct 18 run) | first slides in ~10 min or less, ~15–20 min / 30 slides | ~5–6 min | ~5–6 min | not timed |
-| Price (current, checked 11 Nov 2026) | $39 ≤30 slides, $59 for 31–50, one-time, no subscription; limited-time $9.75 for new users | Free plan; paid ~$8–20/seat/mo* | $4.99/deck | from $15/user/mo |
+| Price (BetterPPT checked 7 Dec 2026; other columns checked 11 Nov 2026) | $39 ≤30 slides, $59 for 31–50, one-time, no subscription; a limited-time 50% off for everyone is running at the time of writing | Free plan; paid ~$8–20/seat/mo* | $4.99/deck | from $15/user/mo |
 \* Gamma's pricing page blocked our checker; range from third-party listings. Check gamma.app/pricing.
 
 ## The data-heavy slide (Technology & R&D)
